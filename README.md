@@ -6,10 +6,14 @@
 **Awakened Demon** · by **Ambiente**
 
 [![Version](https://img.shields.io/badge/version-1.0.1-9b2c45?style=for-the-badge)](https://github.com/xAmbiente/Devil-Awakened-Serein-Theme)
-[![Serein](https://img.shields.io/badge/platform-Serein-242424?style=for-the-badge)](https://github.com/ViceVerse-cz/Serein)
+[![Serein](https://img.shields.io/badge/platform-Serein-242424?style=for-the-badge)](https://github.com/xAmbiente/Devil-Awakened-Serein-Theme)
 [![License: CC0](https://img.shields.io/badge/license-CC0-78CB56?style=for-the-badge)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 *A little darkness. A little chaos. Fully awakened.*
+
+<br>
+
+<img src="screenshot.png" alt="Devil Awakened theme running in Serein" width="100%">
 
 </div>
 
@@ -36,10 +40,10 @@ The extension's internal theme name is **Awakened Demon**.
 
 | Element | Dark mode | Light mode |
 |---|---:|---:|
-| Accent | `#78CB56` | `#EA4848` |
-| Link | `#78CB56` | `#FFFFFF` |
+| Accent | `#78CB56` | `#78CB56` |
+| Link | `#78CB56` | `#78CB56` |
 | Main text | `#FFFFFF` | `#FFFFFF` |
-| Hover surface | `#17171AA7` | Transparent |
+| Hover surface | `#17171AA7` | `#17171AA7`|
 | Window base | Transparent | Transparent |
 
 The dark palette uses a vivid green accent against a transparent, dark interface. The light palette switches to a red accent while retaining the artwork-led look.
