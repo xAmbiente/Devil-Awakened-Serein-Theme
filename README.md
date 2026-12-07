@@ -6,7 +6,7 @@
 **Awakened Demon** · by **Ambiente**
 
 [![Version](https://img.shields.io/badge/version-1.0.1-9b2c45?style=for-the-badge)](https://github.com/xAmbiente/Devil-Awakened-Serein-Theme)
-[![Serein](https://img.shields.io/badge/platform-Serein-242424?style=for-the-badge)](https://github.com/xAmbiente/Devil-Awakened-Serein-Theme)
+[![Serein](https://img.shields.io/badge/platform-Serein-242424?style=for-the-badge)]([https://github.com/ViceVerse-cz/Serein)
 [![License: CC0](https://img.shields.io/badge/license-CC0-78CB56?style=for-the-badge)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 *A little darkness. A little chaos. Fully awakened.*
